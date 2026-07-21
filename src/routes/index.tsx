@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { TopBar, Brandbar, Nav } from "@/components/site/Header";
 import { Hero } from "@/components/site/Hero";
+import { StatsBand } from "@/components/site/StatsBand";
 import { TrendingDestinations } from "@/components/site/TrendingDestinations";
 import {
   DomesticPackages,
@@ -19,11 +20,12 @@ export const Route = createFileRoute("/")({
 
 function Index() {
   return (
-    <div className="min-h-screen bg-white">
+    <div className="min-h-screen bg-classic">
       <TopBar />
       <Brandbar />
       <Nav />
       <Hero />
+      <StatsBand />
       <TrendingDestinations />
       <DomesticPackages />
       <DestinationPills />
